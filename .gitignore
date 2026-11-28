@@ -1,0 +1,22 @@
+# Build artifacts
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+.venv/
+venv/
+*.egg-info/
+
+# Caches / logs
+.cache/
+*.log
+*.tmp
+
+# Local/private — never commit (secret-leak guard, cf. patenter isolation)
+.env
+.env.*
+*.bak
+*.bak_*
+config.yaml
+config.local/

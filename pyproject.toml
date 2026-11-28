@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cbeta"
+version = "0.1.0"
+description = "CBETA Online Buddhist Q&A wrapper — bilingual ZH/EN, any-language questions, cited sources"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "VLw"}]
+dependencies = []
+
+[project.scripts]
+cbeta = "cbeta:main"
